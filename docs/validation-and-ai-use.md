@@ -12,7 +12,7 @@ Status: awaiting the student's AI-off prediction. The changed-input experiment h
 
 Fixed experiment: change only Apple WACC, from 9.00% to 11.00%. Hold operating projections, terminal growth, quote, target weights, illustrative Apple weight, threshold and checks fixed. Compare Apple DCF value, portfolio impact, the pilot review status and mandate verdict. This is separate from the original Project 2 trading-cost experiment.
 
-With AI off, make your own prediction for the direction of each output, any expected threshold crossing and decision effect, the reasoning, and what would surprise you. Write it in `docs/locked-prediction.md`, commit it to GitHub and retain the immutable commit URL before the changed run. Keep the prediction file intact. After it is visible on the GitHub capstone branch, run `python run_locked_capstone.py FULL_PREDICTION_COMMIT_SHA` from the capstone checkout. The runner checks the commit against the GitHub branch before evaluating the changed WACC. After the run, append the exact command, run date, actual outputs, decision effect and any divergence diagnosis here.
+With AI off, make your own prediction for the direction of each output, any expected threshold crossing and decision effect, the reasoning, and what would surprise you. Write it in `docs/locked-prediction.md`, commit it to GitHub and retain the immutable commit URL before the changed run. Keep the prediction file intact. After it is visible on the GitHub capstone branch, keep AI closed and run `python run_locked_capstone.py FULL_PREDICTION_COMMIT_SHA` from the capstone checkout. The runner checks the commit against the GitHub branch before evaluating the changed WACC. After the run, append the exact command, run date, actual outputs, decision effect and any divergence diagnosis here.
 
 ## Generative AI
 
@@ -28,3 +28,4 @@ The structural guard rejects unexpected keys, unknown topics, numerical text and
 - Streamlit AppTest passed the baseline render, a missing-credential error, rejection of a fabricated numerical clearance claim, acceptance of a structurally valid evidence request and reset of acceptance when the response changed.
 - The first Streamlit smoke check exceeded the default three-second test timeout on cold imports. The successful tests used a 45-second timeout. The legacy Project 2 UI test's app path was corrected to match the actual repository root.
 - The changed-input runner's invalid-SHA path refused to run. The 11% WACC scenario was not evaluated.
+- The Streamlit launch from the new Python 3.14 environment served the web page and health endpoint. All 15 tests passed after the legacy test path correction.
