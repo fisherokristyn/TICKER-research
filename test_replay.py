@@ -107,7 +107,7 @@ class ReplayTests(unittest.TestCase):
                 volume = 0 if (date, ticker) == ("2024-01-02", "BND") else 1000
                 rows.append(f"{date},{ticker},99,100,{volume}")
         csv = "\n".join(rows).encode()
-        app = Path(__file__).resolve().parents[1] / "app.py"
+        app = Path(__file__).resolve().parent / "app.py"
         def offline():
             raise AssertionError("Unexpected market request")
 

@@ -1,89 +1,30 @@
-I used OpenAI ChatGPT and Codex to assist with planning, coding, debugging, and documentation.
+I used OpenAI ChatGPT and Codex for planning, coding, testing and drafting documentation. The app also supports Purdue GenAI Studio for an independent committee challenge.
 
-The analysis, validation, and final investment decision are my own. This project is for educational purposes and is not investment advice.
+The analysis and decision are mine. This project is for education and is not investment advice.
 
-# FIN 43900 Project 2 ? Investment Management Application
+# Meridian Committee Review
 
-Run the Meridian Foundation mandate checker with `py mandate.py`.
+This FIN 43900 capstone combines Apple's FY2025-based corporate valuation with the Meridian Foundation's Strategy B portfolio. It evaluates a non-live pilot and the readiness of the system for decision use.
 
-## Run on Windows
+## Start the app
 
-Use Python 3.12 or 3.13 and open PowerShell in this project folder. In an environment
-where the Python launcher selects a compatible version, run:
+Use Python 3.14. From the repository root on Windows:
 
 ```powershell
-py -m pip install -r requirements.txt
-py -m streamlit run app.py
+py -3.14 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m streamlit run capstone_app.py
 ```
 
-If `py` defaults to a different version, select an installed compatible version, for
-example `py -3.13 -m pip install -r requirements.txt` followed by
-`py -3.13 -m streamlit run app.py`. Run tests with
-`py -m unittest discover -s tests -v` using the same interpreter. The mandate and
-trade arithmetic tests also run on standard Python without the UI dependencies.
+On macOS or Linux, use `python3.14` to create the virtual environment and `.venv/bin/python` for the last two commands. Open the local URL shown in the terminal. The baseline needs no credentials or data downloads after installing dependencies.
 
-## Historical inputs
+PowerShell users can set their Purdue key and available model in their local environment as `GENAI_API_KEY` and `GENAI_MODEL` before starting Streamlit. See the [Purdue API guide](https://docs.rcac.purdue.edu/services/genai/api/) for access and model IDs. Select **Request Purdue GenAI Studio challenge**. If the call fails, record the failure, copy the exact app prompt into a generative AI tool, paste the unedited response into the app and record how you validated or corrected it. Accept the evidence request only after checking the claims. The app offers a download of the exact prompt and raw response after acceptance.
 
-The app requests actual VT, BND, and SHV daily history from Yahoo Finance using
-[yfinance](https://ranaroussi.github.io/yfinance/reference/yfinance.price_history.html).
-If the download is unavailable, select **Local CSV** and upload a file or place
-it at `data/market.csv`. Use the header `date,ticker,adj_close,close,volume`.
-Supply one row per ETF per NYSE trading session in the common period, with ISO
-dates (YYYY-MM-DD), USD split- and dividend-adjusted close, closing price on
-the same split basis as volume, and share volume. Retain the vendor, download
-date, and adjustment conventions with the file. Use consecutive sessions
-and enough history for the selected estimation window plus a January trade.
-The dashboard can export the loaded snapshot. Check data redistribution rights
-before uploading snapshots to GitHub.
+## Source and evidence
 
-The rolling hurdle uses monthly U.S. CPI-U, all items, not seasonally adjusted
-([FRED CPIAUCNS](https://fred.stlouisfed.org/series/CPIAUCNS)). If needed, upload a
-FRED CSV or save it as `data/cpi.csv` with header `observation_date,CPIAUCNS`.
+- Project 1 supplies `apple_submission.project()` and `apple_submission.value()`. The separate `dcf.py` uses training inputs, so the capstone uses the Apple-specific model.
+- Project 2 supplies Strategy B from `strategies.BASELINES` and the checks in `compliance.mandate_checks()` and `compliance.verdict()`. The original Project 2 replay remains in `app.py`.
+- The new transmission and decision are in `capstone_model.committee_review()`. Each percentage uses a decimal internally. The scenario holds every other position flat and keeps mandate evidence independent of assumed Apple exposure.
+- [Decision memo](docs/decision-memo.md), [validation and AI use](docs/validation-and-ai-use.md), [visible output](docs/visible-output.md), [launch post](docs/launch-post.md) and [submission manifest](docs/manifest.md).
 
-Optional issuer evidence can be uploaded or placed at `data/holdings.csv`.
-Use `ticker,as_of,available,issuer,weight,exempt`. Dates are ISO dates, weights
-are fractions, and exemption flags are true or false. Each dated ETF snapshot
-must cover 100% of the fund, with underlying holdings mapped to consistent
-ultimate issuer IDs and a documented exemption policy. Use the historical
-publication date for `available`. The app uses the latest eligible snapshot
-published before the decision day and at most 45 days old. A missing snapshot
-for a positive ETF weight leaves the issuer check UNVERIFIED. Current holdings
-cannot attest to historical compliance.
-
-## Prototype conventions
-
-- The signal and covariance use data through November. The trading decision
-  freezes at the final December close and the replay trades at the first January close
-  after rechecking modeled capacity and turnover. Modern adjusted-price histories
-  can contain vendor corrections and are not archived point-in-time vintages.
-- Market returns use adjusted closes and assume reinvested ETF distributions.
-  Cash earns zero. The replay excludes quarterly foundation withdrawals, actual
-  settlement balances, taxes, and unmodeled fees. The committee view leaves
-  payout funding and operational readiness unresolved.
-- The 60/40 benchmark has annual rebalancing and no explicit transaction costs.
-  Modeled ETF trading charges apply on both buys and sales. Opening funding
-  incurs costs and is reported separately from the annual turnover cap.
-- Baselines remain visible as hypothetical results even when their targets fail.
-  The active replay skips numerically infeasible targets. It may show hypothetical
-  results despite missing issuer evidence, which never clears a portfolio for trading.
-  Risk and committee stops are review flags in this prototype.
-- Infeasibility, historical rule failures, and missing evidence are visible in
-  the dashboard. No strategy has committee approval. The calendar-year loss
-  statement still requires CIO clarification.
-
-### Download and use a local snapshot
-
-Run `py download_data.py` with the interpreter used for Streamlit. The script
-downloads and validates the daily Yahoo series and writes `data/market.csv` and
-`data/market-data-card.md`. Existing snapshots are preserved. To save a refresh
-under a separate filename, use `py download_data.py --output data/market-refresh.csv`.
-Yahoo must have published the most recent completed NYSE session for all three
-ETFs. If it has not, retry later. A network error or a gap in the common sample
-stops the export.
-
-Start the app with `py -m streamlit run app.py`. Select **Local CSV** in the
-sidebar. It automatically reads `data/market.csv` if present, or you can upload
-a different snapshot under **Market data CSV**. In this mode the app makes no
-Yahoo or FRED requests. To evaluate the inflation hurdle offline, also supply
-`data/cpi.csv` or use **Optional CPI CSV override**. The dashboard labels the
-objective UNVERIFIED if CPI or overlapping five-year observations are missing.
+The capstone branch preserves the original main branch. The locked changed-input result remains pending until the author writes an AI-off prediction and commits it to GitHub. See the validation record for the fixed test inputs.

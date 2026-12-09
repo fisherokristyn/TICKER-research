@@ -1,0 +1,17 @@
+# Baseline visible output
+
+| Input or result | Value |
+| --- | --- |
+| Corporate valuation anchor | Apple FY2025 closing balances |
+| Archived reference quote | $336.94 per share on September 24, 2026 at 2:06 p.m. EDT |
+| WACC / terminal growth | 9.00% / 2.50% |
+| Apple DCF value | $124.61 per share |
+| Strategy B target | 58.20% VT / 38.80% BND / 0% SHV / 3.00% cash |
+| Apple allocation | Illustrative 3.00% inside VT, or 1.746% of NAV |
+| Apple shock / portfolio impact | −63.02% / −1.1003% (−$1,100,258 on $100 million) |
+| Proposed escalation threshold | 1.20% portfolio loss |
+| Mandate | UNVERIFIED |
+| Action | Advance to non-live pilot review only. Zero live dollars. |
+| System | Revise before decision use. |
+| AI challenge | Real interaction and acceptance pending |
+| Locked changed-input run | Pending prior GitHub prediction commit |

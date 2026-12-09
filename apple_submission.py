@@ -453,20 +453,22 @@ def assert_balanced(rows):
     return checks
 
 
-def value(rows):
+def value(rows, *, wacc=WACC):
+    if not isfinite(wacc) or wacc <= max(0, TERMINAL_GROWTH):
+        raise ValueError("WACC must be finite, positive and above terminal growth.")
     assert_balanced(rows)
     # Do not conceal cash deficits by clipping them into a full company value.
     if any(r["owner_fcfe"] < 0 or r["fcff"] <= 0 for r in rows):
-        positive_pv = sum(max(0.0, r["fcff"]) / (1 + WACC) ** i
+        positive_pv = sum(max(0.0, r["fcff"]) / (1 + wacc) ** i
                           for i, r in enumerate(rows, 1))
         raise ValueError(
             f"Positive explicit FCFF PV only: {positive_pv:,.3f} USD millions. "
             "A loss-year scenario needs a funded recovery before a full value per share; "
             "negative cash flow cannot support a positive going-concern perpetuity."
         )
-    pv_explicit = sum(r["fcff"] / (1 + WACC) ** i for i, r in enumerate(rows, 1))
-    terminal = rows[-1]["fcff"] * (1 + TERMINAL_GROWTH) / (WACC - TERMINAL_GROWTH)
-    pv_terminal = terminal / (1 + WACC) ** len(rows)
+    pv_explicit = sum(r["fcff"] / (1 + wacc) ** i for i, r in enumerate(rows, 1))
+    terminal = rows[-1]["fcff"] * (1 + TERMINAL_GROWTH) / (wacc - TERMINAL_GROWTH)
+    pv_terminal = terminal / (1 + wacc) ** len(rows)
     enterprise = pv_explicit + pv_terminal
     # Operating leases remain in operating expenses; do not deduct them again.
     bridge = OPENING["cash"] + OPENING["securities"] - OPERATING_CASH_RESERVE - OPENING["debt"]
