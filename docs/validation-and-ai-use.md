@@ -25,8 +25,15 @@ The forecast correctly expected the mandate verdict to stay unchanged, but named
 
 ChatGPT and Codex were used on December 9, 2026 to interpret assignment criteria, locate reusable components, draft the implementation, design tests and draft documentation. The model/version is not exposed in this chat. The capstone app's `capstone_ai.request_challenge()` passes the exact app evidence and prompt to the configured Purdue model. The model selects a case-specific tension and drafts an evidence request the committee can act on. Guarded output and human acceptance are required for a complete review packet. Suggestions have no authority over portfolio math, mandate outcomes or trade decisions.
 
-The structural guard rejects unexpected keys, unknown topics, numerical text and malformed responses. It cannot verify prose claims, so a human compares each claim with the evidence and accepts or rejects the request. Record the model ID and date, exact prompt, raw response, challenged claim, evidence, and final disposition here. Pending a real model interaction. Test fixtures only exercise the guard and do not count as a live challenged-output case.
+The structural guard rejects unexpected keys, unknown topics, numerical text and malformed responses. A reviewer checks prose claims against the displayed evidence before accepting a request.
 
+### Reviewed manual exchange
+
+On December 10, 2026, the author reported using OpenAI Codex for the manual fallback. The specific model and version were not reported. The app displayed “The API response is unavailable. Use the manual prompt and record the API failure.” Purdue GenAI Studio also did not load in the browser. The [app export](reviewed-ai-challenge.txt) preserves the exact prompt and the JSON entered for the successful review.
+
+The first paste was rejected with “Expected a JSON object.” Codex helped remove line breaks inside the quoted strings while preserving the response wording. The guard then accepted the JSON. The author's screenshot shows the verification checkbox selected, the committee-packet confirmation and the downloaded export.
+
+Codex said the modeled loss being below the proposed threshold did not establish mandate compliance and asked for evidence about the threshold, settlement and payouts. The accompanying Codex-assisted review checked the request against the app. The baseline loss of 1.10% is below the proposed 1.20% pilot escalation threshold. That threshold is a capstone review rule. The mandate remains UNVERIFIED independently, and settlement and payout controls remain unresolved. The author accepted the evidence request in the app. The review qualifies it by asking the committee to confirm or revise the proposed threshold and separately obtain evidence on settlement, payouts and zero live allocation.
 
 ## Checks run on December 9, 2026
 

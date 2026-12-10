@@ -13,5 +13,5 @@
 | Mandate | UNVERIFIED |
 | Action | Advance to non-live pilot review only. Zero live dollars. |
 | System | Revise before decision use. |
-| AI challenge | Real interaction and acceptance pending |
+| AI challenge | Codex manual fallback accepted after review. [Prompt and response](reviewed-ai-challenge.txt) |
 | Locked changed-input run | [Prediction locked](https://github.com/fisherokristyn/TICKER-research/commit/ffb31d220665d31ae43ad1e7e6363f9e3bc82fb1); 11% WACC yielded $95.15 and −1.25%, deferring the pilot |

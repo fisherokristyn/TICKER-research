@@ -1,4 +1,4 @@
-I used OpenAI ChatGPT and Codex to plan, build, test and document this project. The app supports Purdue GenAI Studio for generating an independent committee challenge.
+I used OpenAI ChatGPT and Codex to plan, build, test and document this project. I used Codex for the manual committee challenge after the Purdue GenAI Studio API failed.
 
 The analysis and decision are mine. This project is for education and is not investment advice.
 
