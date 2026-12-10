@@ -27,4 +27,4 @@ PowerShell users can set their Purdue key and available model in their local env
 - The new transmission and decision are in `capstone_model.committee_review()`. Each percentage uses a decimal internally. The scenario holds every other position flat and keeps mandate evidence independent of assumed Apple exposure.
 - [Decision memo](docs/decision-memo.md), [validation and AI use](docs/validation-and-ai-use.md), [visible output](docs/visible-output.md), [launch post](docs/launch-post.md) and [submission manifest](docs/manifest.md).
 
-The capstone branch preserves the original main branch. The locked changed-input result remains pending until the author writes an AI-off prediction and commits it to GitHub. See the validation record for the fixed test inputs.
+The capstone branch preserves the original main branch. The validation record links the locked GitHub prediction and reports the subsequent changed-input results.

@@ -12,6 +12,8 @@ Strategy B targets 58.2% VT, 38.8% BND and 3% cash. Its opening reserve check pa
 
 The Project 1 FY2025-anchored model values Apple at $124.61 per share at 9% WACC. Relative to the archived September 24, 2026 quote of $336.94, the scenario implies a 63.02% repricing. Illustrating with a 3% Apple weight in VT, the modeled Apple weight across Strategy B is 1.746%. Applying that shock reduces the modeled $100 million reserve by 1.10%, or about $1.10 million, holding other positions flat. That is below the proposed escalation threshold, which keeps non-live pilot review open.
 
+In the locked 11% WACC run, modeled value fell to $95.15 and the portfolio loss reached 1.25%, triggering a deferral for committee risk review. Live allocation stayed at zero and the mandate remained unverified.
+
 The model cannot establish a current Apple fair value, actual issuer holdings, joint downside across markets, or readiness to meet payouts and settle sales. The $124.61 estimate and archived quote use different date anchors. Terminal value accounts for about three quarters of enterprise value, so the repricing is sensitive to long-run assumptions. Treat it as a classroom stress, with no forecast probability attached.
 
 **Committee ask.** Permit evidence gathering for a non-live pilot and direct revisions to the decision system. Revisit the action after a matched-date exposure and valuation review. Revisit decision-use approval after the holdings, liquidity and reserve controls pass and the committee accepts an independently reviewed challenge.

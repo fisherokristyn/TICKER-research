@@ -9,7 +9,7 @@ GitHub paths below target the published capstone branch. Replace branch links wi
 | AI component | [capstone_ai.py](https://github.com/fisherokristyn/TICKER-research/blob/capstone/capstone_ai.py), request_challenge and guard_challenge |
 | Visible output | [visible-output.md](https://github.com/fisherokristyn/TICKER-research/blob/capstone/docs/visible-output.md) |
 | Decision memo | [decision-memo.md](https://github.com/fisherokristyn/TICKER-research/blob/capstone/docs/decision-memo.md) |
-| Validation and AI use | [validation-and-ai-use.md](https://github.com/fisherokristyn/TICKER-research/blob/capstone/docs/validation-and-ai-use.md) · Locked prediction commit URL pending |
+| Validation and AI use | [validation-and-ai-use.md](https://github.com/fisherokristyn/TICKER-research/blob/capstone/docs/validation-and-ai-use.md) · [Locked prediction commit](https://github.com/fisherokristyn/TICKER-research/commit/ffb31d220665d31ae43ad1e7e6363f9e3bc82fb1) |
 | Launch post | [launch-post.md](https://github.com/fisherokristyn/TICKER-research/blob/capstone/docs/launch-post.md) |
 | Video 1 · How I built with AI | Pending YouTube link, duration, timestamps, transcript and access check. Maximum 6:00. |
 | Video 2 · Technical overview | Pending YouTube link, duration, timestamps, transcript and access check. Maximum 10:00. |
