@@ -6,7 +6,7 @@ GitHub paths below target the published capstone branch. Replace branch links wi
 | --- | --- |
 | Repository and run instructions | [Capstone README](https://github.com/fisherokristyn/TICKER-research/blob/capstone/README.md) |
 | Runnable Python app | [capstone_app.py](https://github.com/fisherokristyn/TICKER-research/blob/capstone/capstone_app.py) · [requirements.txt](https://github.com/fisherokristyn/TICKER-research/blob/capstone/requirements.txt) · [.env.example](https://github.com/fisherokristyn/TICKER-research/blob/capstone/.env.example) |
-| AI component | [capstone_ai.py](https://github.com/fisherokristyn/TICKER-research/blob/capstone/capstone_ai.py), request_challenge and guard_challenge |
+| AI component | [capstone_ai.py](https://github.com/fisherokristyn/TICKER-research/blob/capstone/capstone_ai.py), request_challenge and guard_challenge · [Reviewed exchange](https://github.com/fisherokristyn/TICKER-research/blob/capstone/docs/reviewed-ai-challenge.txt) |
 | Visible output | [visible-output.md](https://github.com/fisherokristyn/TICKER-research/blob/capstone/docs/visible-output.md) |
 | Decision memo | [decision-memo.md](https://github.com/fisherokristyn/TICKER-research/blob/capstone/docs/decision-memo.md) |
 | Validation and AI use | [validation-and-ai-use.md](https://github.com/fisherokristyn/TICKER-research/blob/capstone/docs/validation-and-ai-use.md) · [Locked prediction commit](https://github.com/fisherokristyn/TICKER-research/commit/ffb31d220665d31ae43ad1e7e6363f9e3bc82fb1) |
@@ -19,8 +19,9 @@ GitHub paths below target the published capstone branch. Replace branch links wi
 | Transcript 3 | Pending corrected GitHub transcript link. |
 | Optional deployment | Local Streamlit run with [GitHub instructions](https://github.com/fisherokristyn/TICKER-research/blob/capstone/README.md). |
 
+- [ ] Confirm each video opening names AI use, says the analysis and decision are mine, and says the work is educational and not investment advice. Keep my face visible in all three and start Video 3 with the live app.
 - [ ] Check GitHub and all three YouTube links while logged out.
 - [ ] Verify transcripts and attach or link them in the repository.
-- [ ] Freeze the repository revision after recording the validation and AI evidence.
+- [ ] Freeze the repository revision after recording the validation and AI evidence, then verify every GitHub target at that revision.
 - [ ] Attach the same decision memo, validation record, launch-post draft and manifest Markdown files to Brightspace.
 - [ ] Check the enforced deadline in Brightspace and verify the submission receipt.

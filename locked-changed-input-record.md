@@ -33,7 +33,7 @@ The obsereved result was within my expected range.
 The actual change of $4.09 per share was consistent with my initial estimate. This demonstrates how sensitive the valuation is to assumptions about Apple's long-term performance.
 
 - Required partner/reviewer evidence:
-Reviewer name: Oliana Ozbaki oozbaki@purdue.edu
+Project 1 peer-review contact details omitted from the capstone branch.
 Reviwer Date: 10/19/2026 11:37 am
 Response: "I think 3.0% terminal growth is on the high side but defensible. It’s below long-run nominal GDP growth and below the roughly 4% FCFF growth in your forecast years. Still, I’d use 2.5% as your base case and show 3.0% as the upside.
 

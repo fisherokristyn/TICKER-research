@@ -16,9 +16,11 @@ py -3.14 -m venv .venv
 .\.venv\Scripts\python.exe -m streamlit run capstone_app.py
 ```
 
-On macOS or Linux, use `python3.14` to create the virtual environment and `.venv/bin/python` for the last two commands. Open the local URL shown in the terminal. The baseline needs no credentials or data downloads after installing dependencies.
+On macOS or Linux, use `python3.14` to create the virtual environment and `.venv/bin/python` for the last two commands. Open the local URL shown in the terminal. The baseline needs no credentials or data downloads after installing dependencies. All baseline inputs are committed in the Apple model and Strategy B modules. The capstone does not claim to reproduce Project 2’s historical replay.
 
 PowerShell users can set their Purdue key and available model in their local environment as `GENAI_API_KEY` and `GENAI_MODEL` before starting Streamlit. See the [Purdue API guide](https://docs.rcac.purdue.edu/services/genai/api/) for access and model IDs. Select **Request Purdue GenAI Studio challenge**. If the call fails, record the failure, copy the exact app prompt into a generative AI tool, paste the unedited response into the app and record how you validated or corrected it. Accept the evidence request only after checking the claims. The app offers a download of the exact prompt and raw response after acceptance.
+
+Run the tests from the repository root with `.\.venv\Scripts\python.exe -m unittest discover -v` on Windows or `.venv/bin/python -m unittest discover -v` on macOS or Linux.
 
 ## Source and evidence
 
