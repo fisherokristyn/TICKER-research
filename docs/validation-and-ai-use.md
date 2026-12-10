@@ -71,9 +71,19 @@ For the cash-buffer illustration, I subtracted a $750,000 payout from both start
 | --- | --- | --- | --- |
 | Dec. 9, 2026 | ChatGPT and Codex, model versions unavailable | Scope and implementation of the Apple-to-Meridian handoff | Used the Apple-specific forecast and Strategy B from the submitted source. The baseline, missing-input check and locked run exercised the handoff. |
 | Dec. 10, 2026 | Codex, model version unreported | Proposed a committee evidence request about the mandate, pilot threshold, settlement and payouts | Accepted with a qualification. The baseline dashboard and source distinguish the proposed pilot escalation threshold from the mandate checks. The app first rejected the formatting. Fixing the JSON preserved the wording and allowed the review to proceed. |
+| Dec. 10, 2026 | Anthropic Claude, model version unreported | Flagged sensitivity to the illustrative Apple weight and requested dated holdings | Qualified. The exposure sensitivity supports the pilot concern. The mandate check still requires portfolio-wide evidence. |
 | Dec. 10, 2026 | Codex, model version unavailable | Reviewed both sets of prior grading feedback | Used the instructor's feedback to check the setup, documentation, decision triggers and privacy. Kept the locked prediction and reported outputs intact. |
 
-The manual challenge helped identify an operational issue the valuation alone could not resolve. Its request needed a clearer distinction between a proposed pilot gate and mandate requirements. The failed paste also showed why format checks and human evidence review are both necessary. This register documents one challenge output from Codex. A second independent response has yet to be compared.
+The manual challenge helped identify an operational issue the valuation alone could not resolve. Its request needed a clearer distinction between a proposed pilot gate and mandate requirements. The failed paste also showed why format checks and human evidence review are both necessary. Both outputs were generated from the same prompt. I saved the [Codex export](reviewed-ai-challenge.txt) and [Claude export](reviewed-ai-challenge-claude.txt). The prompt text matches and both saved responses pass the structural guard.
+
+### Independent comparison
+
+| Tool | What it prioritized | What the evidence supports |
+| --- | --- | --- |
+| OpenAI Codex | Settlement, payouts, and the distinction between the pilot threshold and mandate compliance | The dashboard reports a baseline loss below the proposed threshold while the mandate is UNVERIFIED. Keep the request for documented payout and settlement controls. |
+| Anthropic Claude | Dated fund holdings to replace the assumed Apple weight | The exposure test moves from a 1.1003% loss at a 3.00% Apple weight inside VT to a 1.2836% loss at 3.50%, crossing the 1.20% pilot trigger. Keep the request for official holdings and their publication dates. |
+
+Claude overstates the case by saying the loss is below the threshold “only because” the Apple weight is illustrative. The outcome depends on both the weight and the size of the modeled repricing. Its suggestion that the mandate verdict hinges on this input also needs qualification. A verified Apple weight improves the stress estimate. It does not verify aggregate issuer exposure, five-day liquidity or annual turnover. The committee should seek official look-through holdings aligned to the decision date and retain Codex’s separate requests for settlement and payout evidence.
 
 ## Fresh GitHub checkout on December 10, 2026
 

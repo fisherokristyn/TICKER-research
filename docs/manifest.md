@@ -6,7 +6,7 @@ GitHub paths below target the published capstone branch. Replace branch links wi
 | --- | --- |
 | Repository and run instructions | [Capstone README](https://github.com/fisherokristyn/TICKER-research/blob/capstone/README.md) |
 | Runnable Python app | [capstone_app.py](https://github.com/fisherokristyn/TICKER-research/blob/capstone/capstone_app.py) · [requirements.txt](https://github.com/fisherokristyn/TICKER-research/blob/capstone/requirements.txt) · [.env.example](https://github.com/fisherokristyn/TICKER-research/blob/capstone/.env.example) |
-| AI component | [capstone_ai.py](https://github.com/fisherokristyn/TICKER-research/blob/capstone/capstone_ai.py), request_challenge and guard_challenge · [Reviewed exchange](https://github.com/fisherokristyn/TICKER-research/blob/capstone/docs/reviewed-ai-challenge.txt) |
+| AI component | [capstone_ai.py](https://github.com/fisherokristyn/TICKER-research/blob/capstone/capstone_ai.py), request_challenge and guard_challenge · [Codex exchange](https://github.com/fisherokristyn/TICKER-research/blob/capstone/docs/reviewed-ai-challenge.txt) · [Claude exchange](https://github.com/fisherokristyn/TICKER-research/blob/capstone/docs/reviewed-ai-challenge-claude.txt) |
 | Visible output | [visible-output.md](https://github.com/fisherokristyn/TICKER-research/blob/capstone/docs/visible-output.md) |
 | Decision memo | [decision-memo.md](https://github.com/fisherokristyn/TICKER-research/blob/capstone/docs/decision-memo.md) |
 | Validation and AI use | [validation-and-ai-use.md](https://github.com/fisherokristyn/TICKER-research/blob/capstone/docs/validation-and-ai-use.md) · [Locked prediction commit](https://github.com/fisherokristyn/TICKER-research/commit/ffb31d220665d31ae43ad1e7e6363f9e3bc82fb1) |

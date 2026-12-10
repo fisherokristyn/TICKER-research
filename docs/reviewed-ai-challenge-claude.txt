@@ -1,0 +1,10 @@
+You are the independent reviewer of a classroom investment committee case. Identify the most decision-critical tension between the Apple valuation scenario and the portfolio mandate or pilot proposal. Explain the tension and propose a specific evidence request capable of resolving it. Use only the supplied facts. Do not estimate numbers, invent sources, clear a mandate, or recommend a trade. Use no digits in your text. Return only a JSON object with exactly these keys: topic (reference_date, issuer_exposure, or portfolio_controls), challenge, evidence_request. Keep each of the last two fields between 20 and 500 characters.
+
+{
+  "issuer_exposure": "VT weight 58.2%. Apple weight inside VT 3.0% is illustrative. Other exposures are held flat. Dated issuer holdings are missing.",
+  "portfolio_controls": "Modeled impact -1.10%; proposed threshold 1.20%; mandate UNVERIFIED. Settlement and payout controls are unresolved. Advance Strategy B to non-live pilot review only. Allocate zero live dollars.",
+  "reference_date": "FY2025-anchored DCF value $124.61; archived quote $336.94 from September 24, 2026, 2:06 p.m. EDT; different valuation and quote dates."
+}
+
+Raw response
+{"topic":"issuer_exposure","challenge":"The modeled impact sits below the proposed threshold only because it rests on an illustrative Apple weight inside the global equity fund, and dated issuer holdings are missing. If the true weight differs from the illustration, the result could land on the other side of the threshold, so the pilot review and the unverified mandate status both depend on an unconfirmed input.","evidence_request":"Obtain the fund provider's official dated holdings file showing Apple's actual weight inside the global equity fund as of both the valuation reference date and the archived quote date, with its publication date, so the illustrative weight can be confirmed or replaced."}
