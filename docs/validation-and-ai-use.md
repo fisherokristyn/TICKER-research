@@ -6,6 +6,18 @@
 - Portfolio inputs: Project 2's Strategy B static target and $100 million reserve. The 3% Apple share of VT and 1.20% portfolio loss threshold were introduced for this capstone as illustrative assumptions. Source coverage excludes live holdings, settlement, payouts, other instruments' repricing and reserve drift in the capstone snapshot.
 - Multiply the VT target by the illustrative Apple weight inside VT and the percentage change from the archived quote to the modeled DCF value. Any computed loss at or above the proposed threshold escalates the pilot. The independent mandate result still requires verified portfolio-wide evidence.
 
+### Material input lineage
+
+| Input | Source and timing | Definition and treatment |
+| --- | --- | --- |
+| Apple financial base and shares | [Apple FY2025 Form 10-K](https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm), fiscal year ended September 27, 2025. [Project 1 model](../apple_submission.py) records the source locations and assumptions. | FY2025 opening values in USD millions and 14,773.260 million period-end shares. Projections cover FY2026–FY2030. Discount unlevered cash flows, add excess financial assets and subtract debt, then divide by shares. |
+| Forecast and discount assumptions | [Project 1 model](../apple_submission.py), FY2025 valuation anchor | Tenor is five explicit years with year-end discounting and a terminal perpetuity. Baseline WACC of 9.00% and terminal growth of 2.50% are model assumptions. The locked change uses 11.00% WACC only. |
+| Archived Apple quote | Recorded in [Project 1](../apple_submission.py) from Stock Analysis for September 24, 2026 at 2:06 p.m. EDT | $336.94 per share is a frozen comparison mark. No live feed or vendor refresh enters the run. The quote is later than the balance-sheet anchor, so the gap is used as a stress, with no probability or claim of same-date mispricing. |
+| Portfolio size, allocation and restrictions | [Lab 13 case classification](../meridian-mandate-classification.md), [Project 2 weights](../strategies.py) and [mandate checks](../compliance.py) | $100 million modeled NAV. Strategy B sets aside 3% cash and assigns the other 97% in a 60/40 VT/BND split. The 60/40 split is a policy reference. The stress does not reproduce benchmark returns or a historical strategy ranking. |
+| Apple exposure and escalation threshold | [Capstone assumptions](../capstone_model.py) | Illustrative 3.00% Apple weight within VT, or 1.746% of NAV, with other asset marks held flat. A proposed 1.20% loss of NAV escalates pilot review. Dated look-through holdings and independent mandate evidence are still required. |
+
+The baseline uses committed constants and source citations. It does not bundle historical price or holdings feeds or rely on an omitted data file. Any later use of dated holdings must record the observation and publication dates, retain sources, and replace the illustrative exposure explicitly.
+
 ## Locked Changed-Input Record
 
 I locked my [prediction on GitHub](https://github.com/fisherokristyn/TICKER-research/commit/ffb31d220665d31ae43ad1e7e6363f9e3bc82fb1) on December 9, 2026 at 11:03 p.m. EST. I then ran the experiment locally through `Run-Capstone.cmd`, which invoked `py run_locked_capstone.py ffb31d220665d31ae43ad1e7e6363f9e3bc82fb1` and verified the prediction commit. Results below are rounded to the displayed precision.
@@ -90,3 +102,15 @@ Claude overstates the case by saying the loss is below the threshold “only bec
 - Cloned the published capstone branch at `f7bf029` into a separate directory and created a new Windows Python 3.14.7 virtual environment. Installed the tracked `requirements.txt`. The resolved environment included Streamlit 1.68.0, pandas 3.1.2, NumPy 2.5.5, pandas-market-calendars 5.7.1 and yfinance 1.8.0.
 - The first launch attempt started before installation finished and returned “No module named streamlit.” After installation finished, Streamlit served the app with HTTP 200 and reported a healthy server. The app rendered $124.61 per share, the $336.94 archived quote, and −1.10% portfolio impact with no market-data file or API key required.
 - The fresh environment passed all 15 tests with `python -m unittest discover -v`. The locked WACC experiment was not rerun for this check. Subsequent edits addressed documentation and legacy contact information while the runnable source and dependencies stayed at the tested revision.
+
+## Submission audit and additional known-answer checks
+
+On December 10, 2026, I used Codex to audit the Brightspace rubric and checklist against the capstone and prior grading feedback. I verified the existing cold-run evidence and cross-checked the pilot trigger with independently recomputed arithmetic. The exact baseline handoff was `0.582 × 0.03 × (124.6141401801889 / 336.94 − 1) = −0.0110025806151063`, or a 1.1003% NAV loss. It agrees with the app.
+
+| Input check | Observed behavior |
+| --- | --- |
+| Apple scenario value equals the $336.94 reference price | Zero portfolio impact. Pilot review remains open. |
+| Synthetic Apple values of $105.40 and $105.30, at the same 3% exposure within VT | Unrounded losses of 1.199824% and 1.200343% respectively. The first remains in pilot review and the second escalates. The mandate remains UNVERIFIED in both. |
+| Non-finite Apple exposure | Withheld the impact and deferred the pilot. The mandate remains UNVERIFIED. |
+
+The synthetic values probe the action boundary. They are separate from the locked WACC run. The trigger uses unrounded impact. Figures that round to the same displayed percentage can therefore lead to different actions on opposite sides of the threshold.
