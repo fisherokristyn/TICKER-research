@@ -1,0 +1,65 @@
+FIN 43900 Capstone Video 1 — How I Built It With AI
+Recording: https://youtu.be/S3V2be9cDhE (3:02)
+Language: en
+Source: YouTube automatic captions, corrected for names and obvious transcription errors.
+
+[0:14] I used OpenAI ChatGPT and Codex to plan,
+[0:18] build, test, and document this capstone.
+[0:21] I used Codex for the manual committee
+[0:23] challenge after the Purdue GenAI Studio
+[0:25] API failed and Claude for an independent
+[0:28] comparison. Analysis and decision are
+[0:30] mine. This project is for education and
+[0:32] is not investment advice.
+[0:35] I started with two projects I'd already
+[0:37] built. My corporate finance project
+[0:39] estimated Apple's value from projected
+[0:41] cash flows. My investment project
+[0:43] evaluated strategies for a fictional
+[0:45] foundation. I joined them by asking how
+[0:47] an Apple repricing could affect whether
+[0:49] the committee should advance the
+[0:51] portfolio pilot. The Apple valuation now
+[0:54] feeds the portfolio scenario and can
+[0:56] change the pilot decision. I used Codex
+[0:59] to locate the original valuation and
+[1:01] mandate functions, build the handoff
+[1:03] between them and test what happens when
+[1:05] the Apple exposure is missing. In that
+[1:07] test, the app withheld the loss estimate
+[1:09] and deferred the pilot.
+[1:22] For the committee challenge, the Purdue
+[1:24] API call failed. So, I copied the app's
+[1:26] exact prompt into Codex. Codex pointed
+[1:29] out that a modeled loss below the
+[1:33] proposed threshold doesn't establish
+[1:35] mandate compliance. It asked for
+[1:37] evidence about the threshold,
+[1:38] settlement, and payouts. My review
+[1:41] checked that the threshold is a proposed
+[1:42] pilot escalation rule and that the
+[1:45] mandate independently remains
+[1:46] unverified. I accepted the evidence
+[1:48] request with that qualification. The app
+[1:51] initially rejected the pasted response
+[1:53] because of its formatting. After the
+[1:55] line breaks inside the quoted strings
+[1:57] were removed, the app accepted the JSON
+[1:59] and exported the prompt and response. I
+[2:04] also gave Claude the exact same prompt.
+[2:06] Claude focused on the assumed Apple
+[2:08] weight instead of settlement and
+[2:09] payouts. The exposure sensitivity
+[2:11] supported that concern, but verifying
+[2:13] the Apple weight alone would still leave
+[2:16] the broader mandate unverified. I kept
+[2:18] the two evidence requests separate.
+[2:28] Um, I wrote and committed my own
+[2:29] prediction before writing the changed
+[2:31] input experiment with AI closed. [Unclear fragment]
+[2:34] [Unclear fragment]
+[2:43] The run confirmed the predicted
+[2:44] direction and threshold crossing.
+[2:46] Looking back, I would use the app's
+[2:47] precise mandate label in my prediction.
+[2:49] It was unverified in both cases.

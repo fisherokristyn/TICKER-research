@@ -11,10 +11,10 @@ The written evidence and runnable source are available at the [frozen GitHub rev
 | Decision memo | [decision-memo.md](https://github.com/fisherokristyn/TICKER-research/blob/183682cd54b51219197580ccc0ee7d376f904f6f/docs/decision-memo.md) |
 | Validation and AI use | [validation-and-ai-use.md](https://github.com/fisherokristyn/TICKER-research/blob/183682cd54b51219197580ccc0ee7d376f904f6f/docs/validation-and-ai-use.md) · [Locked prediction commit](https://github.com/fisherokristyn/TICKER-research/commit/ffb31d220665d31ae43ad1e7e6363f9e3bc82fb1) |
 | Launch post | [launch-post.md](https://github.com/fisherokristyn/TICKER-research/blob/183682cd54b51219197580ccc0ee7d376f904f6f/docs/launch-post.md) |
-| Video 1 · How I built with AI | Pending YouTube link, duration, timestamps, transcript and access check. Maximum 6:00. |
-| Video 2 · Technical overview | Pending YouTube link, duration, timestamps, transcript and access check. Maximum 10:00. |
+| Video 1 · How I built with AI | [video 1](https://youtu.be/S3V2be9cDhE) · 3:02 · 0:14 disclosures, 0:35 project reuse, 1:22 Codex review, 2:04 Claude comparison, 2:28 locked prediction. |
+| Video 2 · Technical overview | [vid 2](https://youtu.be/CRzSLlJH0lk) · 3:52 · Unlisted shown on YouTube. Caption timecodes pending. |
 | Video 3 · Committee presentation | Pending YouTube link, duration, timestamps, transcript and access check. Maximum 8:00. |
-| Transcript 1 | Pending corrected, timestamped `docs/transcript-video-1.txt`. |
+| Transcript 1 | [Official timestamped transcript](https://github.com/fisherokristyn/TICKER-research/blob/capstone/docs/transcript-video-1.txt). |
 | Transcript 2 | Pending corrected, timestamped `docs/transcript-video-2.txt`. |
 | Transcript 3 | Pending corrected, timestamped `docs/transcript-video-3.txt`. |
 | Optional deployment | Local Streamlit run with [GitHub instructions](https://github.com/fisherokristyn/TICKER-research/blob/183682cd54b51219197580ccc0ee7d376f904f6f/README.md). |
