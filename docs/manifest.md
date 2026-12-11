@@ -1,28 +1,28 @@
 # Brightspace submission manifest
 
-This manifest tracks the capstone submission. Video access and transcript checks require the actual recordings.
+The written evidence and runnable source are available at the [frozen GitHub revision](https://github.com/fisherokristyn/TICKER-research/tree/183682cd54b51219197580ccc0ee7d376f904f6f). Video access and transcript checks require the actual recordings.
 
 | Item | Location or status |
 | --- | --- |
-| Repository and run instructions | [Capstone README](https://github.com/fisherokristyn/TICKER-research/blob/capstone/README.md) |
-| Runnable Python app | [capstone_app.py](https://github.com/fisherokristyn/TICKER-research/blob/capstone/capstone_app.py) · [requirements.txt](https://github.com/fisherokristyn/TICKER-research/blob/capstone/requirements.txt) · [.env.example](https://github.com/fisherokristyn/TICKER-research/blob/capstone/.env.example) |
-| AI component | [capstone_ai.py](https://github.com/fisherokristyn/TICKER-research/blob/capstone/capstone_ai.py), request_challenge and guard_challenge · [Codex exchange](https://github.com/fisherokristyn/TICKER-research/blob/capstone/docs/reviewed-ai-challenge.txt) · [Claude exchange](https://github.com/fisherokristyn/TICKER-research/blob/capstone/docs/reviewed-ai-challenge-claude.txt) |
-| Visible output | [visible-output.md](https://github.com/fisherokristyn/TICKER-research/blob/capstone/docs/visible-output.md) |
-| Decision memo | [decision-memo.md](https://github.com/fisherokristyn/TICKER-research/blob/capstone/docs/decision-memo.md) |
-| Validation and AI use | [validation-and-ai-use.md](https://github.com/fisherokristyn/TICKER-research/blob/capstone/docs/validation-and-ai-use.md) · [Locked prediction commit](https://github.com/fisherokristyn/TICKER-research/commit/ffb31d220665d31ae43ad1e7e6363f9e3bc82fb1) |
-| Launch post | [launch-post.md](https://github.com/fisherokristyn/TICKER-research/blob/capstone/docs/launch-post.md) |
+| Repository and run instructions | [Capstone README](https://github.com/fisherokristyn/TICKER-research/blob/183682cd54b51219197580ccc0ee7d376f904f6f/README.md) |
+| Runnable Python app | [capstone_app.py](https://github.com/fisherokristyn/TICKER-research/blob/183682cd54b51219197580ccc0ee7d376f904f6f/capstone_app.py) · [requirements.txt](https://github.com/fisherokristyn/TICKER-research/blob/183682cd54b51219197580ccc0ee7d376f904f6f/requirements.txt) · [.env.example](https://github.com/fisherokristyn/TICKER-research/blob/183682cd54b51219197580ccc0ee7d376f904f6f/.env.example) |
+| AI component | [capstone_ai.py](https://github.com/fisherokristyn/TICKER-research/blob/183682cd54b51219197580ccc0ee7d376f904f6f/capstone_ai.py), request_challenge and guard_challenge · [Codex exchange](https://github.com/fisherokristyn/TICKER-research/blob/183682cd54b51219197580ccc0ee7d376f904f6f/docs/reviewed-ai-challenge.txt) · [Claude exchange](https://github.com/fisherokristyn/TICKER-research/blob/183682cd54b51219197580ccc0ee7d376f904f6f/docs/reviewed-ai-challenge-claude.txt) |
+| Visible output | [visible-output.md](https://github.com/fisherokristyn/TICKER-research/blob/183682cd54b51219197580ccc0ee7d376f904f6f/docs/visible-output.md) |
+| Decision memo | [decision-memo.md](https://github.com/fisherokristyn/TICKER-research/blob/183682cd54b51219197580ccc0ee7d376f904f6f/docs/decision-memo.md) |
+| Validation and AI use | [validation-and-ai-use.md](https://github.com/fisherokristyn/TICKER-research/blob/183682cd54b51219197580ccc0ee7d376f904f6f/docs/validation-and-ai-use.md) · [Locked prediction commit](https://github.com/fisherokristyn/TICKER-research/commit/ffb31d220665d31ae43ad1e7e6363f9e3bc82fb1) |
+| Launch post | [launch-post.md](https://github.com/fisherokristyn/TICKER-research/blob/183682cd54b51219197580ccc0ee7d376f904f6f/docs/launch-post.md) |
 | Video 1 · How I built with AI | Pending YouTube link, duration, timestamps, transcript and access check. Maximum 6:00. |
 | Video 2 · Technical overview | Pending YouTube link, duration, timestamps, transcript and access check. Maximum 10:00. |
 | Video 3 · Committee presentation | Pending YouTube link, duration, timestamps, transcript and access check. Maximum 8:00. |
 | Transcript 1 | Pending corrected, timestamped `docs/transcript-video-1.txt`. |
 | Transcript 2 | Pending corrected, timestamped `docs/transcript-video-2.txt`. |
 | Transcript 3 | Pending corrected, timestamped `docs/transcript-video-3.txt`. |
-| Optional deployment | Local Streamlit run with [GitHub instructions](https://github.com/fisherokristyn/TICKER-research/blob/capstone/README.md). |
+| Optional deployment | Local Streamlit run with [GitHub instructions](https://github.com/fisherokristyn/TICKER-research/blob/183682cd54b51219197580ccc0ee7d376f904f6f/README.md). |
 
 - [ ] Confirm each video opening names AI use, says the analysis and decision are mine, and says the work is educational and not investment advice. Keep my face visible in all three and start Video 3 with the live app.
 - [ ] Check GitHub and all three YouTube links while logged out.
 - [ ] Verify transcripts and attach or link them in the repository.
-- [ ] Freeze the repository revision after recording the validation and AI evidence, then verify every GitHub target at that revision.
+- [ ] Verify the frozen written-evidence links and the GitHub links for the corrected transcripts.
 - [ ] Attach the same decision memo, validation record, launch-post draft and manifest Markdown files to Brightspace.
 - [ ] Check the enforced deadline in Brightspace and verify the submission receipt.
 
