@@ -1,0 +1,72 @@
+FIN 43900 Capstone Video 2 — Technical Overview
+Recording: https://youtu.be/CRzSLlJH0lk (3:52)
+Source: YouTube timecodes, with names and the changed-case value checked against Teams captions and the validation record.
+
+[0:07] I used OpenAI ChatGPT and Codex to build
+[0:11] test and document
+[0:15] the integration. I used Codex for the
+[0:17] manual committee challenge after the
+[0:19] Purdue GenAI Studio API failed and Claude for
+[0:22] an independent comparison. The analysis
+[0:25] and decision are mine. This project is
+[0:27] for education.
+[0:32] This project is for education and is not
+[0:33] investment advice.
+[0:36] Um this README gives the setup and
+[0:39] launch commands. Um the Streamlit entry
+[0:42] point is capstone_app.py. Um the
+[0:46] corporate model comes from submission um
+[0:50] apple_submission.py and this project
+[0:53] function.
+[0:55] The project function builds the Apple
+[0:57] forecast and the value, the value
+[1:00] function discounts its cash flows at 9%
+[1:03] WACC. The model gives $124.61
+[1:06] per share. The reference is an archived
+[1:08] quote of $336.94.
+[1:11] Those dates differ so I use a comparison
+[1:13] as an illustrative repricing scenario.
+[1:17] And then I will share
+[1:23] dashboard as well.
+[1:27] And here you see the $124.61.
+[1:30] Um, and then again the reference is an
+[1:32] archived quote of $336.94
+[1:36] [unclear phrase about the quote date]
+[2:04] The investment inputs come
+[2:07] from the original Strategy B target and
+[2:09] the original compliance checks. Strategy
+[2:11] B assigns 58.2% to VT and I assume Apple
+[2:15] makes up 3% of VT for the scenario.
+[2:18] Multiplying the two gives a portfolio
+[2:19] exposure of 1.746%.
+[2:22] Multiplying the exposure by the modeled
+[2:25] Apple repricing gives a baseline
+[2:26] portfolio loss of about 1.10%. The
+[2:29] calculation holds the other positions
+[2:31] flat. The proposed escalation threshold
+[2:34] is 1.20%.
+[2:42] Um
+[2:44] I changed only WACC from 9% to 11%. The
+[2:48] runner verified my prediction commit on
+[2:50] GitHub
+[2:51] before evaluating the changed input. The
+[2:54] higher rate brought modeled value to 95
+[2:57] $95.15 and portfolio loss to 1.25%.
+[3:01] That deferred the pilot for committee
+[3:03] risk review. The mandate remained
+[3:05] unverified because changing a discount
+[3:06] rate doesn't supply doesn't supply
+[3:09] liquidity issuer or turnover evidence.
+[3:16] And then when Apple the Apple exposure
+[3:18] is missing, the app can still have a
+[3:19] corporate valuation, but it withholds
+[3:21] portfolio impact and defers the pilot.
+[3:24] The final component is the AI challenge.
+[3:25] The guard checks the response format and
+[3:28] a person checks its claims against the
+[3:29] evidence before accepting the request.
+[3:31] Those checks serve different purposes.
+[3:33] The code verifies the format. The human
+[3:35] review decides whether the proposed
+[3:37] evidence request belongs in the
+[3:39] committee packet.
