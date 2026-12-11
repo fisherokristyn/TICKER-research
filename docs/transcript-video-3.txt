@@ -1,0 +1,51 @@
+FIN 43900 Capstone Video 3 — Committee Presentation
+Recording: https://youtu.be/oOZzjhf282w (3:28, Unlisted)
+Source: Teams captions from the committee recording. Speech timestamps are from Teams and may differ slightly from YouTube playback.
+
+[0:14] I used OpenAI ChatGPT, and Codex to build, verify,
+[0:17] and document this capstone. I used Codex for the manual committee
+[0:21] challenge after the Purdue GenAI Studio API failed,
+[0:24] and Claude for an independent comparison. The analysis and decision are mine.
+[0:29] This project is for education and is not investment advice.
+[0:34] My recommendation is to advance Strategy B to review for a non-live pilot with
+[0:38] zero live dollars. My separate recommendation is to revise
+[0:42] the system before relying on it for decisions.
+[0:44] I'm asking the committee to authorize evidence gathering and agree on what
+[0:48] would trigger a pause.
+[0:53] As you can see here, the Apple scenario illustrates how
+[0:57] company risk reaches the portfolio through VT.
+[1:00] The baseline models a loss of about 1.10% of the reserve.
+[1:07] That is below my proposed 1.20% threshold for escalating the pilot.
+[1:12] The estimated Apple weight is illustrative. The quote is archived,
+[1:17] and the scenario holds other positions flat.
+[1:20] The locked sensitivity shows how the threshold matters. At 11% WACC,
+[1:25] the modeled loss reaches 1.25%.
+[1:27] Under that scenario, I would defer the pilot for committee
+[1:31] risk review. Both cases allocate 0 live dollars,
+[1:34] and the mandate verdict is unverified in both.
+[1:37] The change affects the pilot decision while the missing compliance evidence
+[1:41] still needs to be supplied.
+[1:44] The AI review raised that same distinction.
+[1:48] staying below a proposed escalation.
+[1:53] Staying below a proposed escalation threshold leaves the mandate question
+[1:57] open. I would ask the committee to confirm or
+[2:00] revise the threshold and request dated issuer holdings and documented settlement
+[2:04] and payout controls. I would also clarify how the foundation
+[2:08] will maintain its reserve and interpret its calendar-year
+[2:12] loss policy.
+[2:15] During one quarter pilot, I would track the calendar-year net
+[2:20] return weekly and escalate a reading near the minus 10% threshold to the CIO.
+[2:24] I would also simulate the quarterly payout On the starting reserve, 3%
+[2:29] cash falls about 2.27% after one payout, while 4% leaves about.
+[2:35] [cash percentage unclear in Teams captions] before costs and market moves. That is why I want to test the cash
+[2:39] buffer. [Unclear transition about pilot operations.] The rolling five-year CPI plus 4
+[2:43] percentage point objective requires separate matched return and inflation data.
+[2:48] My request today is to advance the baseline case to evidence gathering for
+[2:53] a non-live
+[2:54] pilot and to revise the system before decision use.
+[2:57] A validated scenario at or above the threshold would send the pilot back to
+[3:01] committee review. Verified holdings, liquidity, turnover,
+[3:05] and workable payout and reserve controls would let us reconsider the system
+[3:09] approval.
+
+Reference for the unclear cash-buffer figure at 2:35: the decision memo reports approximately 3.27% remaining cash after the payout from a 4% starting cash allocation, before costs and market moves.

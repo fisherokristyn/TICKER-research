@@ -1,6 +1,6 @@
 # Brightspace submission manifest
 
-The written evidence and runnable source are available at the [frozen GitHub revision](https://github.com/fisherokristyn/TICKER-research/tree/183682cd54b51219197580ccc0ee7d376f904f6f). Video access and transcript checks require the actual recordings.
+The written evidence and runnable source are available at the [frozen GitHub revision](https://github.com/fisherokristyn/TICKER-research/tree/183682cd54b51219197580ccc0ee7d376f904f6f). YouTube links and transcript files are listed below. The Video 3 speech index uses Teams timecodes.
 
 | Item | Location or status |
 | --- | --- |
@@ -13,10 +13,10 @@ The written evidence and runnable source are available at the [frozen GitHub rev
 | Launch post | [launch-post.md](https://github.com/fisherokristyn/TICKER-research/blob/183682cd54b51219197580ccc0ee7d376f904f6f/docs/launch-post.md) |
 | Video 1 · How I built with AI | [video 1](https://youtu.be/S3V2be9cDhE) · 3:02 · 0:14 disclosures, 0:35 project reuse, 1:22 Codex review, 2:04 Claude comparison, 2:28 locked prediction. |
 | Video 2 · Technical overview | [vid 2](https://youtu.be/CRzSLlJH0lk) · 3:52 · Unlisted shown on YouTube. 0:07 disclosures, 0:36 setup, 0:50 Apple DCF, 2:04 portfolio handoff, 2:44 locked results, 3:16 failure test. |
-| Video 3 · Committee presentation | Correct committee presentation upload pending. The supplied YouTube recording repeats the Video 2 technical overview. |
+| Video 3 · Committee presentation | [video 3](https://youtu.be/oOZzjhf282w) · 3:28 · Unlisted shown on YouTube. Dashboard visible by 0:30 on YouTube. Teams timecodes: 0:14 disclosures, 0:34 two-part recommendation, 1:20 reversal trigger, 2:15 pilot monitoring, 2:48 committee ask. |
 | Transcript 1 | [Official timestamped transcript](https://github.com/fisherokristyn/TICKER-research/blob/capstone/docs/transcript-video-1.txt). |
 | Transcript 2 | [Official timestamped transcript](https://github.com/fisherokristyn/TICKER-research/blob/capstone/docs/transcript-video-2.txt). |
-| Transcript 3 | Pending corrected, timestamped `docs/transcript-video-3.txt`. |
+| Transcript 3 | [Official timestamped transcript](https://github.com/fisherokristyn/TICKER-research/blob/capstone/docs/transcript-video-3.txt). |
 | Optional deployment | Local Streamlit run with [GitHub instructions](https://github.com/fisherokristyn/TICKER-research/blob/183682cd54b51219197580ccc0ee7d376f904f6f/README.md). |
 
 - [ ] Confirm each video opening names AI use, says the analysis and decision are mine, and says the work is educational and not investment advice. Keep my face visible in all three and start Video 3 with the live app.
@@ -28,7 +28,7 @@ The written evidence and runnable source are available at the [frozen GitHub rev
 
 ## Video evidence index
 
-Add actual timecodes after recording.
+The video rows above contain the timecodes for the evidence indexed below.
 
 | Video | Moments to index |
 | --- | --- |
